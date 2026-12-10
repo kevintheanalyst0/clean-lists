@@ -1,0 +1,903 @@
+{
+ "entities": [
+  {
+   "id": "E001",
+   "name": "Súper Sánchez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E002",
+   "name": "Comercial Vargas",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E003",
+   "name": "Papelería Ramírez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E004",
+   "name": "Abarrotes Ramírez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E005",
+   "name": "Súper González",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E006",
+   "name": "Comercial Ortiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E007",
+   "name": "Miscelánea López",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E008",
+   "name": "Comercial Morales",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E009",
+   "name": "Comercial García",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E010",
+   "name": "Comercial Ramírez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E011",
+   "name": "Tienda Pérez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E012",
+   "name": "Súper Martínez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E013",
+   "name": "Miscelánea García",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E014",
+   "name": "Abarrotes Pérez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E015",
+   "name": "Papelería Salazar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E016",
+   "name": "Tienda Torres",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E017",
+   "name": "Súper Romero",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E018",
+   "name": "Tienda García",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E019",
+   "name": "Ferretería Rivera",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E020",
+   "name": "Abarrotes Ríos",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E021",
+   "name": "Abarrotes Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E022",
+   "name": "Ferretería Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E023",
+   "name": "Súper Ramírez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E024",
+   "name": "Papelería Morales",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E025",
+   "name": "Miscelánea Mendoza",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E026",
+   "name": "Ferretería Sánchez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E027",
+   "name": "Ferretería Salazar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E028",
+   "name": "Tienda Jiménez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E029",
+   "name": "Ferretería Romero",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E030",
+   "name": "Comercial Castro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E031",
+   "name": "Abarrotes López",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E032",
+   "name": "Abarrotes Flores",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E033",
+   "name": "Ferretería Castro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E034",
+   "name": "Ferretería Navarro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E035",
+   "name": "Abarrotes García",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E036",
+   "name": "Súper Torres",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E037",
+   "name": "Comercial Gutiérrez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E038",
+   "name": "Abarrotes Salazar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E039",
+   "name": "Ferretería Gutiérrez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E040",
+   "name": "Súper López",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E041",
+   "name": "Súper Cruz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E042",
+   "name": "Tienda Romero",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E043",
+   "name": "Papelería Rivera",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E044",
+   "name": "Miscelánea Ramírez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E045",
+   "name": "Tienda Navarro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E046",
+   "name": "Abarrotes Jiménez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E047",
+   "name": "Papelería Navarro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E048",
+   "name": "Tienda Rivera",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E049",
+   "name": "Comercial Jiménez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E050",
+   "name": "Abarrotes Medina",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E051",
+   "name": "Papelería Díaz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E052",
+   "name": "Súper Reyes",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E053",
+   "name": "Súper Ríos",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E054",
+   "name": "Ferretería Medina",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E055",
+   "name": "Ferretería Díaz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E056",
+   "name": "Ferretería Jiménez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E057",
+   "name": "Súper Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E058",
+   "name": "Papelería Reyes",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E059",
+   "name": "Miscelánea Pérez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E060",
+   "name": "Súper Rivera",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E061",
+   "name": "Miscelánea Flores",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E062",
+   "name": "Tienda Guzmán",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E063",
+   "name": "Papelería Sánchez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E064",
+   "name": "Papelería Aguilar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E065",
+   "name": "Miscelánea Aguilar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E066",
+   "name": "Ferretería Ríos",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E067",
+   "name": "Miscelánea Medina",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E068",
+   "name": "Papelería Vargas",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E069",
+   "name": "Súper Vargas",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E070",
+   "name": "Tienda Sánchez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E071",
+   "name": "Abarrotes Morales",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E072",
+   "name": "Miscelánea Ortiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E073",
+   "name": "Súper Salazar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E074",
+   "name": "Ferretería Mendoza",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E075",
+   "name": "Papelería Hernández",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E076",
+   "name": "Súper Medina",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E077",
+   "name": "Abarrotes Sánchez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E078",
+   "name": "Abarrotes Aguilar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E079",
+   "name": "Súper Mendoza",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E080",
+   "name": "Comercial Pérez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E081",
+   "name": "Papelería Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E082",
+   "name": "Comercial Aguilar",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E083",
+   "name": "Miscelánea Romero",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E084",
+   "name": "Miscelánea Gómez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E085",
+   "name": "Comercial Rivera",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E086",
+   "name": "Miscelánea Cruz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E087",
+   "name": "Comercial González",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E088",
+   "name": "Papelería Torres",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E089",
+   "name": "Miscelánea Torres",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E090",
+   "name": "Tienda Castro",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E091",
+   "name": "Súper Pérez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E092",
+   "name": "Ferretería Hernández",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E093",
+   "name": "Comercial Hernández",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E094",
+   "name": "Súper Flores",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E095",
+   "name": "Papelería Medina",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E096",
+   "name": "Tienda López",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E097",
+   "name": "Tienda Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E098",
+   "name": "Abarrotes González",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E099",
+   "name": "Abarrotes Ortiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E100",
+   "name": "Abarrotes Martínez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E101",
+   "name": "Tienda Flores",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E102",
+   "name": "Tienda Mendoza",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E103",
+   "name": "Miscelánea Morales",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E104",
+   "name": "Miscelánea Ruiz",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E105",
+   "name": "Ferretería Guzmán",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E106",
+   "name": "Tienda Martínez",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E107",
+   "name": "Papelería Flores",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E108",
+   "name": "Papelería González",
+   "lookalikeOf": null
+  },
+  {
+   "id": "E109",
+   "name": "Papelería Ramos",
+   "lookalikeOf": "Papelería Ramírez"
+  },
+  {
+   "id": "E110",
+   "name": "Súper Sánchez Hermanos",
+   "lookalikeOf": "Súper Sánchez"
+  },
+  {
+   "id": "E111",
+   "name": "Comercial Vargas y Cía",
+   "lookalikeOf": "Comercial Vargas"
+  },
+  {
+   "id": "E112",
+   "name": "Comercial Ortega",
+   "lookalikeOf": "Comercial Ortiz"
+  },
+  {
+   "id": "E113",
+   "name": "Comercial Moreno",
+   "lookalikeOf": "Comercial Morales"
+  },
+  {
+   "id": "E114",
+   "name": "Comercial Garza",
+   "lookalikeOf": "Comercial García"
+  }
+ ],
+ "files": {
+  "clientes-mostrador.csv": [
+   "E013",
+   "E029",
+   "E008",
+   "E031",
+   "E095",
+   "E092",
+   "E042",
+   "E046",
+   "E110",
+   "E059",
+   "E016",
+   "E054",
+   "E014",
+   "E039",
+   "E113",
+   "E081",
+   "E091",
+   "E087",
+   "E025",
+   "E101",
+   "E072",
+   "E019",
+   "E027",
+   "E064",
+   "E048",
+   "E045",
+   "E098",
+   "E052",
+   "E030",
+   "E010",
+   "E057",
+   "E079",
+   "E058",
+   "E056",
+   "E067",
+   "E017",
+   "E096",
+   "E060",
+   "E076",
+   "E080",
+   "E114",
+   "E094",
+   "E041",
+   "E036",
+   "E055",
+   "E037",
+   "E108",
+   "E009",
+   "E062",
+   "E093",
+   "E022",
+   "E007",
+   "E088",
+   "E073",
+   "E004",
+   "E005",
+   "E038",
+   "E049",
+   "E100",
+   "E002",
+   "E021",
+   "E011",
+   "E043",
+   "E020",
+   "E001",
+   "E068",
+   "E035",
+   "E063",
+   "E071",
+   "E074",
+   "E069",
+   "E107",
+   "E104",
+   "E066",
+   "E102",
+   "E103",
+   "E089",
+   "E085",
+   "E109",
+   "E090",
+   "E018"
+  ],
+  "clientes-facturacion.csv": [
+   "E077",
+   "E087",
+   "E072",
+   "E008",
+   "E102",
+   "E096",
+   "E078",
+   "E067",
+   "E061",
+   "E033",
+   "E048",
+   "E103",
+   "E084",
+   "E093",
+   "E108",
+   "E010",
+   "E018",
+   "E013",
+   "E042",
+   "E057",
+   "E056",
+   "E105",
+   "E075",
+   "E066",
+   "E107",
+   "E092",
+   "E006",
+   "E007",
+   "E088",
+   "E040",
+   "E049",
+   "E111",
+   null,
+   "E047",
+   "E037",
+   "E098",
+   "E050",
+   "E011",
+   "E081",
+   "E055",
+   "E022",
+   "E091",
+   "E002",
+   "E097",
+   "E004",
+   "E086",
+   "E041",
+   "E044",
+   "E099",
+   "E005",
+   "E080",
+   "E039",
+   "E019",
+   "E059",
+   "E014",
+   "E114",
+   "E035",
+   "E032",
+   "E053",
+   "E062",
+   "E026",
+   "E020",
+   "E109",
+   "E015",
+   "E101",
+   "E046",
+   "E082",
+   "E068",
+   "E063",
+   "E064",
+   "E027",
+   "E070",
+   "E034",
+   "E073",
+   "E023",
+   "E083",
+   "E052",
+   "E029",
+   "E085"
+  ],
+  "clientes-whatsapp.csv": [
+   "E099",
+   "E006",
+   "E012",
+   "E045",
+   "E083",
+   "E018",
+   "E106",
+   "E026",
+   "E004",
+   "E003",
+   "E101",
+   "E100",
+   "E041",
+   "E113",
+   "E081",
+   "E028",
+   "E029",
+   "E088",
+   "E038",
+   "E110",
+   "E053",
+   "E098",
+   "E009",
+   "E042",
+   "E024",
+   "E020",
+   "E054",
+   "E096",
+   "E072",
+   "E107",
+   "E025",
+   "E071",
+   "E062",
+   "E032",
+   "E087",
+   "E019",
+   "E102",
+   "E078",
+   "E077",
+   "E067",
+   "E007",
+   "E093",
+   "E047",
+   "E109",
+   "E035",
+   "E097",
+   "E086",
+   "E043",
+   "E079",
+   "E044",
+   "E082",
+   "E090",
+   "E073",
+   "E055",
+   "E016",
+   "E114",
+   "E064",
+   "E049"
+  ],
+  "clientes-correos.csv": [
+   "E012",
+   "E019",
+   "E029",
+   "E027",
+   "E042",
+   "E051",
+   "E094",
+   "E021",
+   "E013",
+   "E089",
+   "E045",
+   "E003",
+   "E060",
+   "E057",
+   "E101",
+   "E010",
+   "E065",
+   "E102",
+   "E007",
+   "E017",
+   "E055",
+   "E070",
+   "E032",
+   "E028",
+   "E043",
+   "E106",
+   "E053",
+   "E076",
+   "E049",
+   "E044",
+   "E067",
+   "E091",
+   "E093"
+  ],
+  "clientes-sucursales.csv": [
+   "E006",
+   "E067",
+   "E058",
+   "E013",
+   "E059",
+   "E108",
+   "E030",
+   "E023",
+   "E024",
+   "E038",
+   "E048",
+   "E019",
+   "E090",
+   "E079",
+   "E018",
+   "E050",
+   "E101",
+   "E114",
+   "E094",
+   "E075",
+   "E112",
+   "E105",
+   "E088",
+   "E077",
+   "E069",
+   "E064",
+   "E060",
+   "E061",
+   "E100",
+   "E072",
+   "E084",
+   "E073",
+   "E081",
+   "E065",
+   "E098",
+   "E063",
+   "E068",
+   "E074",
+   "E042",
+   "E049",
+   "E057",
+   "E076",
+   "E113",
+   "E036",
+   "E104",
+   "E095",
+   "E055",
+   "E035",
+   "E005",
+   "E051",
+   "E011",
+   "E014",
+   "E040",
+   "E046",
+   "E016",
+   "E004",
+   "E052",
+   "E043",
+   "E001",
+   "E031",
+   "E032",
+   "E034",
+   "E012",
+   "E033",
+   "E015",
+   "E085"
+  ]
+ }
+}
